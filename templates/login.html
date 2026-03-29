@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50 flex justify-center items-center min-h-screen transition-all duration-700">
+
+<form method="POST" class="bg-white p-6 shadow-2xl rounded-2xl w-80 transform hover:scale-105 transition duration-500 ease-in-out">
+
+<h2 class="text-2xl font-extrabold mb-6 text-gray-700 text-center">Login</h2>
+
+<input type="email" name="email"
+placeholder="Email"
+class="border p-3 w-full mb-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition">
+
+<input type="password" name="password"
+placeholder="Password"
+class="border p-3 w-full mb-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition">
+
+<button class="bg-green-600 text-white w-full p-3 rounded-lg hover:bg-green-700 transition duration-300 shadow-md hover:shadow-lg font-semibold">
+Login
+</button>
+
+<a href="/register" class="text-blue-500 text-sm block mt-4 text-center hover:underline">
+Create account
+</a>
+
+</form>
+
+<!-- Optional small animation -->
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const form = document.querySelector('form');
+    form.classList.add('animate-fadeIn');
+});
+</script>
+
+<style>
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeIn {
+    animation: fadeIn 0.8s ease forwards;
+}
+</style>
+
+</body>
+</html>

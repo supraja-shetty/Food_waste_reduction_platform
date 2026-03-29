@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>FoodShare</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-gray-100">
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+<nav class="bg-green-600 text-white p-4 flex justify-between">
+
+<h1 class="font-bold text-lg">FoodShare</h1>
+
+<div>
+
+<a href="/dashboard" class="mr-4">Dashboard</a>
+<a href="/add" class="mr-4">Add Food</a>
+<a href="/logout">Logout</a>
+
+</div>
+
+</nav>
+
+<div class="p-6">
+
+{% block content %}
+
+{% endblock %}
+
+</div>
+
+</body>
+</html>

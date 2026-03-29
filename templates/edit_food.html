@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2 class="text-xl font-bold mb-4">Edit Food</h2>
+
+<form method="POST" class="bg-white p-6 shadow rounded w-96">
+
+<input type="text" name="food_name"
+value="{{food[1]}}"
+class="border p-2 w-full mb-3">
+
+<input type="text" name="quantity"
+value="{{food[2]}}"
+class="border p-2 w-full mb-3">
+
+<input type="text" name="location"
+value="{{food[3]}}"
+class="border p-2 w-full mb-3">
+
+<input type="text" name="expiry_time"
+value="{{food[4]}}"
+class="border p-2 w-full mb-3">
+
+<textarea name="description"
+class="border p-2 w-full mb-3">{{food[5]}}</textarea>
+
+<button class="bg-blue-600 text-white px-4 py-2 rounded">
+Update
+</button>
+
+</form>
+
+{% endblock %}

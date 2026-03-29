@@ -1,0 +1,62 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2 class="text-2xl font-bold mb-6 text-gray-800">Add Food Donation</h2>
+
+<form method="POST" enctype="multipart/form-data" class="bg-white p-6 shadow-2xl rounded-2xl w-96 mx-auto transform hover:scale-105 transition duration-500 ease-in-out">
+
+    <input type="text" name="food_name"
+           placeholder="Food Name"
+           class="border p-3 w-full mb-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-green-500 transition"
+           required>
+
+    <input type="text" name="quantity"
+           placeholder="e.g. 2 kg / 5 plates"
+           class="border p-3 w-full mb-4 rounded-lg"
+           required>
+
+    <input type="text" name="location"
+           placeholder="Location"
+           class="border p-3 w-full mb-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-green-500 transition"
+           required>
+
+    <input type="datetime-local" name="expiry_time"
+            class="border p-3 w-full mb-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-green-500 transition"
+             required>
+
+    <textarea name="description"
+              placeholder="Description"
+              class="border p-3 w-full mb-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-green-500 transition"
+              required></textarea>
+
+    <label class="font-semibold mb-2 block text-gray-700">Upload Food Image</label>
+    <input type="file" name="image"
+           class="border p-3 w-full mb-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-green-500 transition"
+           accept="image/*">
+
+    <button class="bg-green-600 text-white w-full py-3 rounded-lg font-semibold hover:bg-green-700 shadow-md hover:shadow-lg transition duration-300">
+        Add Food
+    </button>
+
+</form>
+
+<!-- Optional subtle fade-in animation -->
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const form = document.querySelector('form');
+    form.classList.add('animate-fadeIn');
+});
+</script>
+
+<style>
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeIn {
+    animation: fadeIn 0.8s ease forwards;
+}
+</style>
+
+{% endblock %}
